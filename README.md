@@ -33,3 +33,7 @@ The repository contains the following files:
 **css/blackjack_style.css**: A custom CSS file for styling.
 
 **img/**: A folder containing SVG and PNG images of playing cards for the user interface.
+
+## Demo
+
+This project is fully functional as a demo and it's running here [Blackjack 25](https://jnevesaraujo.github.io/Blackjack25/)
